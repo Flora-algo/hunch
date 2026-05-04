@@ -1,0 +1,18 @@
+[
+  {
+    "id": "2026-05-04-023",
+    "date": "2026-05-04",
+    "dayNumber": 23,
+    "dateLabel": "5月4日 · 周一",
+    "title": "中国一年生产\n多少双一次性筷子?",
+    "anchorValue": "300 亿",
+    "anchorUnit": "双",
+    "actualValue": "800 亿",
+    "actualUnit": "双",
+    "correctDirection": "higher",
+    "deltaText": "比参考多",
+    "deltaValue": "+167%",
+    "story": "够绕地球赤道 47 圈。日本 96% 的一次性筷子靠从中国进口。",
+    "source": "prototype-seed"
+  }
+]

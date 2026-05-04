@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: hunch-backend
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: "node server.js"
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: CACHE_DIR
+        value: /var/data
+    disks:
+      - name: hunch-cache
+        mountPath: /var/data
+        sizeGB: 1
